@@ -1,4 +1,4 @@
-# `mama` — measuring and managing autonomy
+# measuring and managing autonomy `(mama)`
 
 > **`mama`** (lowercase, in prose and code) = *measuring and managing
 > autonomy*: **this** method and toolkit: the autonomy-governance component
